@@ -1,0 +1,44 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+!.env.uat.example
+!.env.prod.example
+
+# Logs
+*.log
+log/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+
+# Ruby on Rails
+api/.bundle/
+api/vendor/bundle/
+api/log/*
+!api/log/.keep
+api/tmp/*
+!api/tmp/.keep
+api/storage/*
+!api/storage/.keep
+api/public/assets/
+api/public/packs/
+api/node_modules/
+api/coverage/
+
+# Test / Coverage
+coverage/
+
+# Docker / Database local data
+database/data/
+
+# Runtime files
+*.pid
+*.pid.lock

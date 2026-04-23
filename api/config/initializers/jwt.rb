@@ -1,0 +1,2 @@
+JWT_SECRET = ENV.fetch("JWT_SECRET") { "JEpCHvADUmcMF4wvjbih4WqdlP+6vadSLQsYRICZyxg=" }
+JWT_EXPIRES_IN = ENV.fetch("JWT_EXPIRES_IN") { "3600s" }

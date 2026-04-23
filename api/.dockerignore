@@ -1,0 +1,11 @@
+.git
+.log
+tmp/
+.env
+node_modules/
+.byebug_history
+storage/
+public/packs
+public/packs-test
+public/assets
+config/credentials.yml.enc
